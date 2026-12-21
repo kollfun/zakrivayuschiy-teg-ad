@@ -14,15 +14,16 @@ const iconButtonArray = document.querySelectorAll('.card__icon-button');
 
 iconButtonArray.forEach((iconButton, index) => {
   iconButton.onclick = () =>
-    toggleIsLiked(likeHeartArray[index], likeButtonArray[index]);
+    toggleIsLiked(likeHeartArray[index], likeButtonArray[index], iconButton);
 });
 
 likeButtonArray.forEach((button, index) => {
-  button.onclick = () => toggleIsLiked(likeHeartArray[index], button);
+  button.onclick = () => toggleIsLiked(likeHeartArray[index], button, iconButtonArray[index]);
 });
 
-function toggleIsLiked(heart, button) {
-  heart.classList.toggle('is-liked');
+function toggleIsLiked(heart, button, iconButton) {
+  const isLiked = heart.classList.toggle('is-liked');
+  iconButton.setAttribute('aria-pressed', String(isLiked));
   setButtonText(heart, button);
 }
 

@@ -4,6 +4,9 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Закрывающий тег</title>
+    <link rel="icon" href="./svg/favicon.svg" type="image/svg+xml" />
+    <link rel="icon" href="./images/favicon.ico" sizes="32x32" />
+    <link rel="apple-touch-icon" href="./images/mobile-icon.png" />
     <link rel="stylesheet" href="./fonts/fonts.css" />
     <link rel="stylesheet" href="./styles/variables.css" />
     <link rel="stylesheet" href="./styles/globals.css" />
@@ -11,8 +14,258 @@
     <link rel="stylesheet" href="./styles/animations.css" />
   </head>
   <body class="page">
-    <header class="header"></header>
-    <main></main>
+    <header class="header frame">
+      <p class="header__logo" aria-hidden="true">&lt;/HTML&gt;</p>
+      <h1 class="header__title">Закрывающий тег</h1>
+    </header>
+
+    <main class="content frame">
+      <ul class="cards">
+        <li>
+          <article class="card">
+            <h2 class="card__title">Фритрек и нулевой спринт: Подготовка к работе</h2>
+            <div class="card__media">
+              <img class="card__image card__image--start" src="./images/night-road.webp" width="1254" height="1254" alt="Бирюзовый фургон у дороги в сумеречном лесу" />
+              <span class="card__label" aria-hidden="true">старт</span>
+            </div>
+            <div class="card__body">
+              <p>Первые уроки знакомят с редактором кода, инструментами браузера и устройством HTML-страницы. Самая простая разметка уже даёт видимый результат.</p>
+              <p>Первая отметка в этом дневнике — момент, когда файл index.html впервые открылся как сайт.</p>
+              <div class="card__actions">
+                <button class="card__icon-button" type="button" aria-label="Нравится" aria-pressed="false">
+                  <svg class="like-icon" width="39" height="36" viewBox="0 0 39 36" aria-hidden="true">
+                    <g class="heart">
+                      <path class="contour" d="M12 9h3v3h-3z M15 9h3v3h-3z M21 9h3v3h-3z M24 9h3v3h-3z M9 12h3v3h-3z M18 12h3v3h-3z M27 12h3v3h-3z M9 15h3v3h-3z M27 15h3v3h-3z M12 18h3v3h-3z M24 18h3v3h-3z M15 21h3v3h-3z M21 21h3v3h-3z M18 24h3v3h-3z" />
+                      <path class="main-body" d="M12 12h3v3h-3z M15 12h3v3h-3z M21 12h3v3h-3z M24 12h3v3h-3z M12 15h3v3h-3z M24 15h3v3h-3z M15 18h3v3h-3z M18 18h3v3h-3z M21 18h3v3h-3z M18 21h3v3h-3z" />
+                      <path class="core" d="M15 15h3v3h-3z M18 15h3v3h-3z M21 15h3v3h-3z" />
+                    </g>
+                    <path class="sparks" d="M4 2h3v3H4z M31 3h3v3h-3z M1 18h3v3H1z M35 15h3v3h-3z M7 28h3v3H7z M30 29h3v3h-3z M18 1h3v3h-3z" />
+                  </svg>
+                </button>
+                <button class="button card__like-button" type="button">
+                  <span class="button__text" lang="en">Like</span>
+                </button>
+              </div>
+            </div>
+          </article>
+        </li>
+        <li>
+          <article class="card">
+            <h2 class="card__title">1 спринт: Я — чистый лист</h2>
+            <div class="card__media">
+              <img class="card__image card__image--blank" src="./images/night-road.webp" width="1254" height="1254" alt="Бирюзовый фургон у дороги в сумеречном лесу" loading="lazy" />
+              <span class="card__label" aria-hidden="true">интерес</span>
+            </div>
+            <div class="card__body">
+              <p>В начале проекта у пустого файла много возможных продолжений. Разметка становится понятнее, когда выделяешь основные секции и подбираешь для каждой подходящий тег.</p>
+              <p>Вместо попытки сразу сверстать страницу целиком я начал с шапки и навигации.</p>
+              <div class="card__actions">
+                <button class="card__icon-button" type="button" aria-label="Нравится" aria-pressed="false">
+                  <svg class="like-icon" width="39" height="36" viewBox="0 0 39 36" aria-hidden="true">
+                    <g class="heart">
+                      <path class="contour" d="M12 9h3v3h-3z M15 9h3v3h-3z M21 9h3v3h-3z M24 9h3v3h-3z M9 12h3v3h-3z M18 12h3v3h-3z M27 12h3v3h-3z M9 15h3v3h-3z M27 15h3v3h-3z M12 18h3v3h-3z M24 18h3v3h-3z M15 21h3v3h-3z M21 21h3v3h-3z M18 24h3v3h-3z" />
+                      <path class="main-body" d="M12 12h3v3h-3z M15 12h3v3h-3z M21 12h3v3h-3z M24 12h3v3h-3z M12 15h3v3h-3z M24 15h3v3h-3z M15 18h3v3h-3z M18 18h3v3h-3z M21 18h3v3h-3z M18 21h3v3h-3z" />
+                      <path class="core" d="M15 15h3v3h-3z M18 15h3v3h-3z M21 15h3v3h-3z" />
+                    </g>
+                    <path class="sparks" d="M4 2h3v3H4z M31 3h3v3h-3z M1 18h3v3H1z M35 15h3v3h-3z M7 28h3v3H7z M30 29h3v3h-3z M18 1h3v3h-3z" />
+                  </svg>
+                </button>
+                <button class="button card__like-button" type="button">
+                  <span class="button__text" lang="en">Like</span>
+                </button>
+              </div>
+            </div>
+          </article>
+        </li>
+        <li>
+          <article class="card">
+            <h2 class="card__title">1 спринт: А если не получится?</h2>
+            <div class="card__media">
+              <img class="card__image card__image--doubt" src="./images/night-road.webp" width="1254" height="1254" alt="Бирюзовый фургон у дороги в сумеречном лесу" loading="lazy" />
+              <span class="card__label" aria-hidden="true">сомнение</span>
+            </div>
+            <div class="card__body">
+              <p>На одном экране всё выглядит правильно, а на другом сетка распадается. В такие моменты выручает простой порядок действий: найти первый проблемный блок и проверить его размеры.</p>
+              <p>Пара строк в инструментах разработчика помогла понять, где появился лишний отступ.</p>
+              <div class="card__actions">
+                <button class="card__icon-button" type="button" aria-label="Нравится" aria-pressed="false">
+                  <svg class="like-icon" width="39" height="36" viewBox="0 0 39 36" aria-hidden="true">
+                    <g class="heart">
+                      <path class="contour" d="M12 9h3v3h-3z M15 9h3v3h-3z M21 9h3v3h-3z M24 9h3v3h-3z M9 12h3v3h-3z M18 12h3v3h-3z M27 12h3v3h-3z M9 15h3v3h-3z M27 15h3v3h-3z M12 18h3v3h-3z M24 18h3v3h-3z M15 21h3v3h-3z M21 21h3v3h-3z M18 24h3v3h-3z" />
+                      <path class="main-body" d="M12 12h3v3h-3z M15 12h3v3h-3z M21 12h3v3h-3z M24 12h3v3h-3z M12 15h3v3h-3z M24 15h3v3h-3z M15 18h3v3h-3z M18 18h3v3h-3z M21 18h3v3h-3z M18 21h3v3h-3z" />
+                      <path class="core" d="M15 15h3v3h-3z M18 15h3v3h-3z M21 15h3v3h-3z" />
+                    </g>
+                    <path class="sparks" d="M4 2h3v3H4z M31 3h3v3h-3z M1 18h3v3H1z M35 15h3v3h-3z M7 28h3v3H7z M30 29h3v3h-3z M18 1h3v3h-3z" />
+                  </svg>
+                </button>
+                <button class="button card__like-button" type="button">
+                  <span class="button__text" lang="en">Like</span>
+                </button>
+              </div>
+            </div>
+          </article>
+        </li>
+        <li>
+          <article class="card">
+            <h2 class="card__title">2 спринт: Погоня за идеалом</h2>
+            <div class="card__media">
+              <img class="card__image card__image--precision" src="./images/night-road.webp" width="1254" height="1254" alt="Бирюзовый фургон у дороги в сумеречном лесу" loading="lazy" />
+              <span class="card__label" aria-hidden="true">точность</span>
+            </div>
+            <div class="card__body">
+              <p>С макетом легко увлечься отдельными пикселями. Сначала стоит проверить сетку и повторяющиеся отступы, а потом заняться деталями.</p>
+              <p>Больше всего времени сэкономили общие стили для элементов, которые встречались несколько раз.</p>
+              <div class="card__actions">
+                <button class="card__icon-button" type="button" aria-label="Нравится" aria-pressed="false">
+                  <svg class="like-icon" width="39" height="36" viewBox="0 0 39 36" aria-hidden="true">
+                    <g class="heart">
+                      <path class="contour" d="M12 9h3v3h-3z M15 9h3v3h-3z M21 9h3v3h-3z M24 9h3v3h-3z M9 12h3v3h-3z M18 12h3v3h-3z M27 12h3v3h-3z M9 15h3v3h-3z M27 15h3v3h-3z M12 18h3v3h-3z M24 18h3v3h-3z M15 21h3v3h-3z M21 21h3v3h-3z M18 24h3v3h-3z" />
+                      <path class="main-body" d="M12 12h3v3h-3z M15 12h3v3h-3z M21 12h3v3h-3z M24 12h3v3h-3z M12 15h3v3h-3z M24 15h3v3h-3z M15 18h3v3h-3z M18 18h3v3h-3z M21 18h3v3h-3z M18 21h3v3h-3z" />
+                      <path class="core" d="M15 15h3v3h-3z M18 15h3v3h-3z M21 15h3v3h-3z" />
+                    </g>
+                    <path class="sparks" d="M4 2h3v3H4z M31 3h3v3h-3z M1 18h3v3H1z M35 15h3v3h-3z M7 28h3v3H7z M30 29h3v3h-3z M18 1h3v3h-3z" />
+                  </svg>
+                </button>
+                <button class="button card__like-button" type="button">
+                  <span class="button__text" lang="en">Like</span>
+                </button>
+              </div>
+            </div>
+          </article>
+        </li>
+        <li>
+          <article class="card">
+            <h2 class="card__title">2 спринт: О тех, кто рядом</h2>
+            <div class="card__media">
+              <img class="card__image card__image--support" src="./images/night-road.webp" width="1254" height="1254" alt="Бирюзовый фургон у дороги в сумеречном лесу" loading="lazy" />
+              <span class="card__label" aria-hidden="true">поддержка</span>
+            </div>
+            <div class="card__body">
+              <p>Обсуждение решений помогает увидеть, как одна и та же задача выглядит с другой стороны. Иногда достаточно объяснить вслух, в каком месте застрял.</p>
+              <p>Пока формулировал вопрос про стили, заметил правило, которое перебивало нужное значение.</p>
+              <div class="card__actions">
+                <button class="card__icon-button" type="button" aria-label="Нравится" aria-pressed="false">
+                  <svg class="like-icon" width="39" height="36" viewBox="0 0 39 36" aria-hidden="true">
+                    <g class="heart">
+                      <path class="contour" d="M12 9h3v3h-3z M15 9h3v3h-3z M21 9h3v3h-3z M24 9h3v3h-3z M9 12h3v3h-3z M18 12h3v3h-3z M27 12h3v3h-3z M9 15h3v3h-3z M27 15h3v3h-3z M12 18h3v3h-3z M24 18h3v3h-3z M15 21h3v3h-3z M21 21h3v3h-3z M18 24h3v3h-3z" />
+                      <path class="main-body" d="M12 12h3v3h-3z M15 12h3v3h-3z M21 12h3v3h-3z M24 12h3v3h-3z M12 15h3v3h-3z M24 15h3v3h-3z M15 18h3v3h-3z M18 18h3v3h-3z M21 18h3v3h-3z M18 21h3v3h-3z" />
+                      <path class="core" d="M15 15h3v3h-3z M18 15h3v3h-3z M21 15h3v3h-3z" />
+                    </g>
+                    <path class="sparks" d="M4 2h3v3H4z M31 3h3v3h-3z M1 18h3v3H1z M35 15h3v3h-3z M7 28h3v3H7z M30 29h3v3h-3z M18 1h3v3h-3z" />
+                  </svg>
+                </button>
+                <button class="button card__like-button" type="button">
+                  <span class="button__text" lang="en">Like</span>
+                </button>
+              </div>
+            </div>
+          </article>
+        </li>
+        <li>
+          <article class="card">
+            <h2 class="card__title">3 спринт: Обходные стратегии</h2>
+            <div class="card__media">
+              <img class="card__image card__image--detour" src="./images/night-road.webp" width="1254" height="1254" alt="Бирюзовый фургон у дороги в сумеречном лесу" loading="lazy" />
+              <span class="card__label" aria-hidden="true">поиск</span>
+            </div>
+            <div class="card__body">
+              <p>Когда первый подход не работает, полезно собрать маленький пример и изучить его отдельно. Так легче заметить, что зависит от разметки, а что от стилей.</p>
+              <p>Простая пробная карточка оказалась удобной площадкой для экспериментов с анимацией.</p>
+              <div class="card__actions">
+                <button class="card__icon-button" type="button" aria-label="Нравится" aria-pressed="false">
+                  <svg class="like-icon" width="39" height="36" viewBox="0 0 39 36" aria-hidden="true">
+                    <g class="heart">
+                      <path class="contour" d="M12 9h3v3h-3z M15 9h3v3h-3z M21 9h3v3h-3z M24 9h3v3h-3z M9 12h3v3h-3z M18 12h3v3h-3z M27 12h3v3h-3z M9 15h3v3h-3z M27 15h3v3h-3z M12 18h3v3h-3z M24 18h3v3h-3z M15 21h3v3h-3z M21 21h3v3h-3z M18 24h3v3h-3z" />
+                      <path class="main-body" d="M12 12h3v3h-3z M15 12h3v3h-3z M21 12h3v3h-3z M24 12h3v3h-3z M12 15h3v3h-3z M24 15h3v3h-3z M15 18h3v3h-3z M18 18h3v3h-3z M21 18h3v3h-3z M18 21h3v3h-3z" />
+                      <path class="core" d="M15 15h3v3h-3z M18 15h3v3h-3z M21 15h3v3h-3z" />
+                    </g>
+                    <path class="sparks" d="M4 2h3v3H4z M31 3h3v3h-3z M1 18h3v3H1z M35 15h3v3h-3z M7 28h3v3H7z M30 29h3v3h-3z M18 1h3v3h-3z" />
+                  </svg>
+                </button>
+                <button class="button card__like-button" type="button">
+                  <span class="button__text" lang="en">Like</span>
+                </button>
+              </div>
+            </div>
+          </article>
+        </li>
+        <li>
+          <article class="card">
+            <h2 class="card__title">3 спринт: Когда опускаются руки</h2>
+            <div class="card__media">
+              <img class="card__image card__image--pause" src="./images/night-road.webp" width="1254" height="1254" alt="Бирюзовый фургон у дороги в сумеречном лесу" loading="lazy" />
+              <span class="card__label" aria-hidden="true">пауза</span>
+            </div>
+            <div class="card__body">
+              <p>После долгой отладки мелкие правки перестают помогать. Пауза даёт возможность вернуться к коду и заново прочитать условия задачи.</p>
+              <p>После перерыва первым делом проверил управление с клавиатуры и нашёл одну пропущенную обводку.</p>
+              <div class="card__actions">
+                <button class="card__icon-button" type="button" aria-label="Нравится" aria-pressed="false">
+                  <svg class="like-icon" width="39" height="36" viewBox="0 0 39 36" aria-hidden="true">
+                    <g class="heart">
+                      <path class="contour" d="M12 9h3v3h-3z M15 9h3v3h-3z M21 9h3v3h-3z M24 9h3v3h-3z M9 12h3v3h-3z M18 12h3v3h-3z M27 12h3v3h-3z M9 15h3v3h-3z M27 15h3v3h-3z M12 18h3v3h-3z M24 18h3v3h-3z M15 21h3v3h-3z M21 21h3v3h-3z M18 24h3v3h-3z" />
+                      <path class="main-body" d="M12 12h3v3h-3z M15 12h3v3h-3z M21 12h3v3h-3z M24 12h3v3h-3z M12 15h3v3h-3z M24 15h3v3h-3z M15 18h3v3h-3z M18 18h3v3h-3z M21 18h3v3h-3z M18 21h3v3h-3z" />
+                      <path class="core" d="M15 15h3v3h-3z M18 15h3v3h-3z M21 15h3v3h-3z" />
+                    </g>
+                    <path class="sparks" d="M4 2h3v3H4z M31 3h3v3h-3z M1 18h3v3H1z M35 15h3v3h-3z M7 28h3v3H7z M30 29h3v3h-3z M18 1h3v3h-3z" />
+                  </svg>
+                </button>
+                <button class="button card__like-button" type="button">
+                  <span class="button__text" lang="en">Like</span>
+                </button>
+              </div>
+            </div>
+          </article>
+        </li>
+        <li>
+          <article class="card">
+            <h2 class="card__title">«Сейчас я здесь»</h2>
+            <div class="card__media">
+              <img class="card__image card__image--here" src="./images/night-road.webp" width="1254" height="1254" alt="Бирюзовый фургон у дороги в сумеречном лесу" loading="lazy" />
+              <span class="card__label" aria-hidden="true">итог</span>
+            </div>
+            <div class="card__body">
+              <p>Последняя карточка объединяет всё, что пригодилось по пути: семантическую разметку, адаптивную сетку, SVG и состояния кнопок.</p>
+              <p>Дальше хочется чаще проверять работу небольшими шагами и сохранять удачные решения для новых проектов.</p>
+              <div class="card__actions">
+                <button class="card__icon-button" type="button" aria-label="Нравится" aria-pressed="false">
+                  <svg class="like-icon" width="39" height="36" viewBox="0 0 39 36" aria-hidden="true">
+                    <g class="heart">
+                      <path class="contour" d="M12 9h3v3h-3z M15 9h3v3h-3z M21 9h3v3h-3z M24 9h3v3h-3z M9 12h3v3h-3z M18 12h3v3h-3z M27 12h3v3h-3z M9 15h3v3h-3z M27 15h3v3h-3z M12 18h3v3h-3z M24 18h3v3h-3z M15 21h3v3h-3z M21 21h3v3h-3z M18 24h3v3h-3z" />
+                      <path class="main-body" d="M12 12h3v3h-3z M15 12h3v3h-3z M21 12h3v3h-3z M24 12h3v3h-3z M12 15h3v3h-3z M24 15h3v3h-3z M15 18h3v3h-3z M18 18h3v3h-3z M21 18h3v3h-3z M18 21h3v3h-3z" />
+                      <path class="core" d="M15 15h3v3h-3z M18 15h3v3h-3z M21 15h3v3h-3z" />
+                    </g>
+                    <path class="sparks" d="M4 2h3v3H4z M31 3h3v3h-3z M1 18h3v3H1z M35 15h3v3h-3z M7 28h3v3H7z M30 29h3v3h-3z M18 1h3v3h-3z" />
+                  </svg>
+                </button>
+                <button class="button card__like-button" type="button">
+                  <span class="button__text" lang="en">Like</span>
+                </button>
+              </div>
+            </div>
+          </article>
+        </li>
+      </ul>
+      <button class="button save-button" type="button" aria-haspopup="dialog">
+        <svg class="button__icon save-button__icon" width="21" height="21" aria-hidden="true">
+          <use href="./svg/floppy.svg#floppy" />
+        </svg>
+        <span class="button__text">Сохранить на память</span>
+      </button>
+    </main>
+
+    <dialog class="save-dialog" aria-labelledby="save-dialog-title">
+      <svg width="39" height="39" aria-hidden="true">
+        <use href="./svg/floppy.svg#floppy" />
+      </svg>
+      <p class="save-dialog__title" id="save-dialog-title">Вставьте дискету, чтобы продолжить</p>
+      <form class="save-dialog__form" method="dialog">
+        <button class="button save-dialog__button" type="submit" autofocus>
+          <span class="button__text">ОК</span>
+        </button>
+      </form>
+    </dialog>
     <script src="./scripts/like.js"></script>
+    <script src="./scripts/dialog.js"></script>
   </body>
 </html>
